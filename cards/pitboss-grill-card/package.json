@@ -1,0 +1,13 @@
+{
+  "name": "pitboss-grill-card",
+  "private": true,
+  "type": "module",
+  "description": "Lovelace cards for the ha-pitboss integration",
+  "scripts": {
+    "build": "esbuild src/index.js --bundle --minify --charset=ascii --target=es2020 --outfile=pitboss-grill-card.js",
+    "test": "node --test test/"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
